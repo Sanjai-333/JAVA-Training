@@ -1,13 +1,12 @@
 public class practice2 {
     public static void main(String[] args){
-        int i = 1;
-        int sum = 0;
-        while(i<=5){
-            sum = sum + i;
-            i++;
-        }
-        System.out.println("Sum : " + sum);
-    } 
-        
-}
+        String[] name = new String[4];
+        name[0] = "Luffy";
+        name[1] = "Zoro";
+        name[2] = "Asta";
+        name[3] = "Mikey";
 
+        System.out.println(name[1]);
+
+    }   
+}
