@@ -1,0 +1,27 @@
+import java.util.Scanner;
+class InvalidAgeException extends Exception{
+    InvalidAgeException(String message){
+        super(message);
+    }
+}
+public class custom_excp_01 {
+    static void checkage(int age) throws InvalidAgeException{
+        if(age < 18){
+            throw new InvalidAgeException("Age must be equal or greater than 18..");
+        }
+        System.out.println("ELigible age..");
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter your age : ");
+        int age = sc.nextInt();
+        try{
+            checkage(age);
+        }
+        catch(InvalidAgeException e){
+            System.out.println(e.getMessage());
+        }
+        sc.close();
+    }
+    
+}
