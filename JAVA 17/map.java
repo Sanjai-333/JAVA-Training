@@ -1,0 +1,22 @@
+import java.util.*;
+public class map {
+    public static void main(String[] args){
+        Map<Integer,String> students = new HashMap<>();
+        students.put(101,"Luffy");
+        students.put(102,"Zoro");
+        students.put(103,"Mikey");
+        students.put(104,"Asta");
+
+        System.out.println("Display all student records");
+
+        for(Map.Entry<Integer,String> entry : students.entrySet()){
+            System.out.println(entry.getKey() + " = " + entry.getValue());
+        }
+            System.out.println(students.get(102));
+            System.out.println(students.containsKey(103));
+            System.out.println(students.containsKey(103));
+            students.put(104,"Draken");
+            System.out.println(students.get(101));
+    }
+    
+}
